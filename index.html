@@ -469,6 +469,7 @@ footer a:hover{color:var(--ink)}
   <div class="wrap foot">
     <div data-i18n="foot1">© 2026 Hangzhou Jinglin Yiyue Co., Ltd.</div>
     <div data-i18n="foot2">One Project Home is free and open source under Apache-2.0.</div>
+    <div><a href="/privacy.html" data-i18n="footPrivacy">Privacy Policy</a> · <a href="/terms.html" data-i18n="footTerms">Terms</a> · <a href="/about.html" data-i18n="footAbout">About</a> · <a href="/contact.html" data-i18n="footContact">Contact</a></div>
   </div>
 </footer>
 
@@ -529,7 +530,8 @@ var zh = {
   relH: "更新公告",
   relSub: "每个版本都在这里，最新在前。完整公告与校验值见 GitHub Releases。",
   foot1: "© 2026 杭州静霖易悦有限责任公司",
-  foot2: "One Project Home 免费开源，采用 Apache-2.0 许可证。"
+  foot2: "One Project Home 免费开源，采用 Apache-2.0 许可证。",
+  footPrivacy: "隐私政策", footTerms: "服务条款", footAbout: "关于我们", footContact: "联系我们"
 };
 var en = {};
 document.querySelectorAll("[data-i18n]").forEach(function(el){ en[el.dataset.i18n] = el.innerHTML; });
