@@ -11,130 +11,343 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jinglinyiyue.cn/">
 <style>
-:root{--paper:#fbfaf7;--ink:#1c2420;--muted:#5a6660;--line:#ddd8cc;--pine:#14655a;--pine-dark:#0d4a42;--sand:#f0ead9;--amber:#c47b12}
+:root{
+  --paper:#f7f7f4; --white:#ffffff; --ink:#101613; --muted:#5c6660;
+  --line:#e2e2da; --pine:#0e5c4d; --pine-deep:#083f34; --amber:#b97a1a;
+  --dark:#0b100e; --dark-2:#121815; --dark-line:#232b27; --dark-muted:#9aa79f;
+  --radius:20px;
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-a{color:var(--pine-dark)}
-a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
-.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
-header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
-.brand{font-weight:700;letter-spacing:.01em}
-.brand span{color:var(--pine)}
-nav a{margin-left:22px;text-decoration:none;color:var(--muted)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(247,247,244,.86);
+  backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);
+  border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:60px;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:650;letter-spacing:-.01em;text-decoration:none}
+.mark{width:26px;height:26px;flex:none}
+nav{display:flex;gap:30px;align-items:center}
+nav a{text-decoration:none;color:var(--muted);font-size:15px}
 nav a:hover{color:var(--ink)}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;padding:72px 0 56px;align-items:center}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,5.4vw,58px);line-height:1.12;margin:0 0 20px;font-weight:600}
-.lede{font-size:20px;color:var(--muted);margin:0 0 30px;max-width:34em}
-.cta{display:flex;gap:14px;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 24px;border-radius:8px;text-decoration:none;font-weight:600}
+nav a.nav-cta{color:#fff;background:var(--ink);padding:8px 16px;border-radius:99px;font-weight:600}
+nav a.nav-cta:hover{background:var(--pine-deep)}
+
+/* hero — Apple lesson: one statement, huge, centered, nothing competing */
+.hero{text-align:center;padding:118px 0 0}
+.kicker{font-size:15px;font-weight:650;color:var(--pine);letter-spacing:.02em;margin:0 0 22px}
+h1{font-size:clamp(46px,7.4vw,92px);line-height:1.02;letter-spacing:-.032em;font-weight:700;margin:0 auto 28px;max-width:12.5em}
+h1 .quiet{color:#a8b0a9}
+.lede{font-size:clamp(19px,2.3vw,23px);line-height:1.5;color:var(--muted);max-width:36em;margin:0 auto 38px}
+.lede strong{color:var(--ink);font-weight:650}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 30px;border-radius:99px;text-decoration:none;font-weight:650;font-size:16.5px;transition:transform .18s ease,background .18s ease}
+.btn:hover{transform:translateY(-1px)}
 .btn-primary{background:var(--pine);color:#fff}
-.btn-primary:hover{background:var(--pine-dark)}
-.btn-ghost{border:1px solid var(--pine);color:var(--pine-dark)}
-.meta{margin-top:18px;color:var(--muted);font-size:15px}
-.tree{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px 28px;font:14.5px/1.9 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;box-shadow:0 14px 34px rgba(28,36,32,.07);overflow-x:auto;white-space:pre}
-.tree b{color:var(--pine-dark)}
+.btn-primary:hover{background:var(--pine-deep)}
+.btn-ghost{border:1px solid #c9cdc2;color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--ink)}
+.meta{margin:22px 0 0;color:var(--muted);font-size:14.5px}
+
+/* product stage — Claude lesson: show the real thing, large */
+.stage{margin:72px auto 0;max-width:980px;text-align:left}
+.window{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 40px 90px rgba(16,22,19,.13),0 4px 18px rgba(16,22,19,.06);overflow:hidden}
+.window-bar{display:flex;align-items:center;gap:8px;padding:15px 20px;border-bottom:1px solid var(--line)}
+.dot{width:11px;height:11px;border-radius:50%;background:#dddcd2}
+.window-title{margin-left:12px;font-size:13.5px;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.window-body{display:grid;grid-template-columns:1fr 1fr;min-height:340px}
+.tree{padding:30px 34px;font:14.5px/2.05 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre;overflow-x:auto}
+.tree b{color:var(--pine-deep);font-weight:650}
 .tree .note{color:var(--amber)}
-section{padding:52px 0;border-top:1px solid var(--line)}
-h2{font-family:Georgia,"Times New Roman",serif;font-size:32px;margin:0 0 14px;font-weight:600}
-.sub{color:var(--muted);max-width:44em;margin:0 0 34px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.grid h3{margin:0 0 8px;font-size:18px}
-.grid p{margin:0;color:var(--muted)}
-.num{color:var(--pine);font-family:Georgia,serif;font-size:22px;display:block;margin-bottom:10px}
-.company{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.company p{color:var(--muted);margin:0 0 14px}
-.facts{border:1px solid var(--line);border-radius:12px;background:#fff;padding:24px 28px}
+.tree .dim{color:#9aa39c}
+.log{border-left:1px solid var(--line);background:#fbfbf8;padding:30px 34px;display:flex;flex-direction:column}
+.log h3{margin:0 0 4px;font-size:15px;font-weight:650}
+.log p{margin:0 0 18px;color:var(--muted);font-size:14.5px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.tool{font:600 13.5px/1 inherit;padding:9px 15px;border-radius:99px;border:1px solid #c9cdc2;background:transparent;color:var(--muted);cursor:pointer}
+.tool[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.log-lines{font:13.5px/1.95 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#39423c;margin:0;padding:0;list-style:none}
+.log-lines .ok{color:var(--pine);font-weight:700}
+.log-lines .zero{color:var(--amber);font-weight:700}
+.stage-caption{text-align:center;color:var(--muted);font-size:14.5px;margin:20px auto 0;max-width:44em}
+
+/* numbers — OpenAI lesson: restraint, facts in a row, no decoration */
+.numbers{padding:96px 0 8px}
+.numbers-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.numbers-grid>div{padding:34px 28px 10px 0}
+.big{font-size:clamp(44px,5vw,64px);font-weight:700;letter-spacing:-.03em;line-height:1;display:block}
+.big small{font-size:.42em;font-weight:650;color:var(--muted);letter-spacing:0}
+.num-label{color:var(--muted);font-size:15px;margin-top:12px;display:block;max-width:16em}
+
+/* statements */
+section{padding:110px 0}
+h2{font-size:clamp(34px,4.6vw,56px);line-height:1.08;letter-spacing:-.028em;font-weight:700;margin:0 0 22px;max-width:15em}
+.sub{font-size:19px;color:var(--muted);max-width:40em;margin:0}
+.rows{margin-top:64px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr 1.35fr;gap:56px;padding:44px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:24px;letter-spacing:-.015em;margin:0;font-weight:680}
+.row p{margin:0;color:var(--muted);font-size:17.5px;max-width:38em}
+.row p strong{color:var(--ink);font-weight:650}
+
+/* dark vault section */
+.dark{background:var(--dark);color:#eef2ee}
+.dark .sub{color:var(--dark-muted)}
+.dark .rows{border-top-color:var(--dark-line)}
+.dark .row{border-bottom-color:var(--dark-line)}
+.dark .row p{color:var(--dark-muted)}
+.dark .row p strong{color:#fff}
+.vault{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:64px}
+.vault-card{border:1px solid var(--dark-line);border-radius:var(--radius);padding:36px;background:var(--dark-2)}
+.vault-card h3{margin:0 0 10px;font-size:21px;letter-spacing:-.01em}
+.vault-card p{margin:0;color:var(--dark-muted)}
+.vault-card .tag{display:inline-block;font-size:13px;font-weight:700;padding:5px 12px;border-radius:99px;margin-bottom:20px}
+.tag-share{background:#173a31;color:#7fd6bd}
+.tag-never{background:#3a2417;color:#f0b27a}
+
+/* company */
+.company{display:grid;grid-template-columns:1.25fr 1fr;gap:72px;align-items:start}
+.company p{color:var(--muted);font-size:18px;margin:0 0 18px;max-width:36em}
+.company p strong{color:var(--ink)}
+.facts{border-top:1px solid var(--line)}
 .facts dl{margin:0}
-.facts dt{color:var(--muted);font-size:14px;margin-top:14px}
-.facts dt:first-child{margin-top:0}
-.facts dd{margin:2px 0 0;font-weight:600}
-footer{padding:34px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:15px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:820px){.hero,.company{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.hero{padding-top:44px}}
+.facts dt{color:var(--muted);font-size:13.5px;padding-top:18px}
+.facts dd{margin:3px 0 0;font-weight:650;font-size:16.5px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.facts a{color:var(--pine-deep);text-decoration:none}
+.facts a:hover{text-decoration:underline}
+
+/* closing */
+.closing{text-align:center;padding:130px 0}
+.closing h2{margin-left:auto;margin-right:auto}
+.closing .sub{margin:0 auto 40px}
+
+footer{border-top:1px solid var(--line);padding:38px 0 52px;color:var(--muted);font-size:14.5px}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--ink)}
+
+/* one orchestrated reveal, nothing scattered */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.6,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .btn{transition:none}
+}
+@media(max-width:860px){
+  nav a:not(.nav-cta){display:none}
+  .hero{padding-top:72px}
+  .window-body{grid-template-columns:1fr}
+  .log{border-left:0;border-top:1px solid var(--line)}
+  .numbers-grid{grid-template-columns:1fr 1fr}
+  .row,.company,.vault{grid-template-columns:1fr;gap:18px}
+  section{padding:72px 0}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"One Project Home","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS, Windows, Linux","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://www.apache.org/licenses/LICENSE-2.0","url":"https://jinglinyiyue.cn/","downloadUrl":"https://github.com/pengyicai203-gif/one-project-home/releases","author":{"@type":"Organization","name":"Hangzhou Jinglin Yiyue Technology Co., Ltd.","email":"pengyicai@jinglinyiyue.cn","address":{"@type":"PostalAddress","addressLocality":"Hangzhou","addressCountry":"CN"}}}
 </script>
 </head>
 <body>
-<div class="wrap">
+
 <header>
-  <div class="brand">Jinglin Yiyue <span>Technology</span></div>
-  <nav>
-    <a href="#product">Product</a>
-    <a href="#how">How it works</a>
-    <a href="#company">Company</a>
-    <a href="https://github.com/pengyicai203-gif/one-project-home">GitHub</a>
-  </nav>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <svg class="mark" viewBox="0 0 26 26" aria-hidden="true"><rect x="1.5" y="1.5" width="23" height="23" rx="6" fill="none" stroke="#0e5c4d" stroke-width="2"/><path d="M7 19V10.5L13 6l6 4.5V19" fill="none" stroke="#101613" stroke-width="2" stroke-linejoin="round"/><circle cx="13" cy="14.5" r="1.8" fill="#b97a1a"/></svg>
+      Jinglin Yiyue Technology
+    </a>
+    <nav>
+      <a href="#product">Product</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#company">Company</a>
+      <a href="https://github.com/pengyicai203-gif/one-project-home">GitHub</a>
+      <a class="nav-cta" href="https://github.com/pengyicai203-gif/one-project-home/releases">Download</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-<div class="hero">
-  <div>
-    <h1>One project.<br>One home.<br>Every AI tool inside it.</h1>
-    <p class="lede"><strong>One Project Home</strong> is a free, open-source file butler for everyday computers. It keeps one workspace per project for all your AI tools — and does the filing, indexing and bookkeeping with deterministic local code, so your model budget goes to real work, not to finding files.</p>
+<div class="wrap">
+  <div class="hero">
+    <p class="kicker">One Project Home</p>
+    <h1>One project. One home.<br><span class="quiet">Every AI tool inside it.</span></h1>
+    <p class="lede">A free, open-source file butler for everyday computers. <strong>One workspace per project</strong> for all your AI tools — filing, indexing and bookkeeping done by deterministic local code, so your model budget goes to real work, not to finding files.</p>
     <div class="cta">
       <a class="btn btn-primary" href="https://github.com/pengyicai203-gif/one-project-home/releases">Download free</a>
       <a class="btn btn-ghost" href="https://github.com/pengyicai203-gif/one-project-home">View source on GitHub</a>
     </div>
-    <p class="meta">Version 0.1.5 · macOS &amp; Windows packages · Apache-2.0 open source · Runs locally, no account</p>
-  </div>
-  <div class="tree" aria-label="Example workspace layout"><b>AI-Workspace/</b>
+    <p class="meta">Version 0.1.5 &nbsp;·&nbsp; macOS &amp; Windows &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Runs locally, no account</p>
+
+    <div class="stage reveal">
+      <div class="window">
+        <div class="window-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="window-title">AI-Workspace — one home per project</span>
+        </div>
+        <div class="window-body">
+          <div class="tree" aria-label="Example workspace layout"><b>AI-Workspace/</b>
   projects/
-    <b>my-project/</b>      <span class="note">← the one workspace</span>
+    <b>my-project/</b>       <span class="note">the one workspace</span>
       assets/  work/  deliverables/
       docs/  downloads/  archive/
     another-project/
-  pending/            <span class="note">← unclear? never guessed</span>
-  duplicates/         <span class="note">← one copy kept</span>
-  <b>sensitive-vault/</b>    <span class="note">← AI stays out</span>
+  pending/             <span class="note">unclear? never guessed</span>
+  duplicates/          <span class="note">one copy kept</span>
+  <b>sensitive-vault/</b>     <span class="note">AI stays out</span>
     outer/  inner/
-  .index/             <span class="note">← single source of truth</span></div>
+  <span class="dim">.index/              single source of truth</span></div>
+          <div class="log">
+            <h3>Whichever tool you open next</h3>
+            <p>It finds the project through the index — no re-scanning your disk, no tokens spent on filing.</p>
+            <div class="tools" role="group" aria-label="Choose an AI tool">
+              <button class="tool" aria-pressed="true" data-tool="Claude Code">Claude Code</button>
+              <button class="tool" aria-pressed="false" data-tool="Codex">Codex</button>
+              <button class="tool" aria-pressed="false" data-tool="Cursor">Cursor</button>
+            </div>
+            <ul class="log-lines" id="logLines" aria-live="polite"></ul>
+          </div>
+        </div>
+      </div>
+      <p class="stage-caption">Plain folders, plain names. Readable in Finder or Explorer — with or without our software.</p>
+    </div>
+  </div>
+
+  <div class="numbers reveal">
+    <div class="numbers-grid">
+      <div><span class="big">1</span><span class="num-label">workspace per project, shared by every AI tool</span></div>
+      <div><span class="big">0</span><span class="num-label">model calls spent on filing, indexing and bookkeeping</span></div>
+      <div><span class="big">$0</span><span class="num-label">free and open source under Apache-2.0, forever</span></div>
+      <div><span class="big">100<small>%</small></span><span class="num-label">local — your files never leave your computer</span></div>
+    </div>
+  </div>
+
+  <section id="product" class="reveal">
+    <h2>Your AI tools are brilliant. Your folders are chaos.</h2>
+    <p class="sub">Downloads here, exports there, a different folder for every tool. Each new session burns tokens re-scanning your disk to find yesterday's work — and sensitive files sit one careless prompt away from exposure. One Project Home fixes the filing layer underneath all of it.</p>
+    <div class="rows">
+      <div class="row">
+        <h3>Organized by project, not by tool</h3>
+        <p>Each project has exactly one workspace. Whichever tool created a file first, <strong>every other tool reads and writes in the same place.</strong> Set the rule once; downloads and cloud artifacts are matched and filed automatically.</p>
+      </div>
+      <div class="row">
+        <h3>Chores cost zero model calls</h3>
+        <p>Watching, filing, deduplication and path bookkeeping run as <strong>deterministic local code</strong> — the kind of work a program should do, not a model. AI tools query a compact index and go straight to the file.</p>
+      </div>
+      <div class="row">
+        <h3>Ambiguous? It asks. It never guesses.</h3>
+        <p>Anything that can't be matched with confidence waits in a pending folder for your call. <strong>Every move is recorded and can be undone.</strong> Nothing is silently relocated, renamed or deleted.</p>
+      </div>
+      <div class="row">
+        <h3>Built for ordinary computers</h3>
+        <p>No GPU, no cloud account, no subscription. An MCP server lets tools like Claude Code, Codex and Cursor query the index directly, and a browser extension fills passwords so <strong>credentials never enter the model at all.</strong></p>
+      </div>
+    </div>
+  </section>
 </div>
 
-<section id="product">
-  <h2>Why it exists</h2>
-  <p class="sub">AI tools scatter files across downloads, desktops and tool-specific folders. Every new session then burns tokens re-scanning your disk to find yesterday's work — and sensitive files sit one careless prompt away from exposure. One Project Home fixes the filing layer underneath all of it.</p>
-  <div class="grid">
-    <div><span class="num">1</span><h3>Organized by project, not by tool</h3><p>Each project has exactly one workspace. Whichever AI tool created a file first, every other tool reads and writes in the same place. Plain folders, plain names — readable in Finder or Explorer without our software.</p></div>
-    <div><span class="num">2</span><h3>Chores cost zero model calls</h3><p>Watching, filing, deduplication and path bookkeeping run as deterministic local code. AI tools query a compact index and go straight to the file instead of re-scanning your disk.</p></div>
-    <div><span class="num">3</span><h3>Sensitive files stay out of reach</h3><p>A layered vault separates shareable files from files AI must never see. Sharing is per-file, per-tool and time-limited, granted by you — an AI can never authorize itself, and passwords never enter model context.</p></div>
-  </div>
-</section>
-
-<section id="how">
-  <h2>How it works</h2>
-  <p class="sub">Downloads and cloud artifacts are matched to a project and filed automatically; anything ambiguous waits in a pending folder instead of being guessed, and every move can be undone. An MCP server lets tools like Claude Code, Codex and Cursor query the index directly, and a browser extension handles password filling so credentials stay out of the model entirely.</p>
-  <div class="cta">
-    <a class="btn btn-primary" href="https://github.com/pengyicai203-gif/one-project-home/releases">Get v0.1.5 for Mac or Windows</a>
-    <a class="btn btn-ghost" href="https://github.com/pengyicai203-gif/one-project-home/blob/main/README.en.md">Read the documentation</a>
-  </div>
-</section>
-
-<section id="company">
-  <h2>About the company</h2>
-  <div class="company">
-    <div>
-      <p>Hangzhou Jinglin Yiyue Technology Co., Ltd. is an independent software studio based in Hangzhou, China. We build practical AI-era tools for individuals and small teams — software that respects your files, your budget and your privacy.</p>
-      <p>One Project Home is our flagship open-source product, developed in public on GitHub under the Apache-2.0 license. We believe the boring layer of AI work — filing, indexing, permissions — should be local, deterministic and free, so people can spend their model budget on creating.</p>
-      <p>Questions, partnerships or press: <a href="mailto:pengyicai@jinglinyiyue.cn">pengyicai@jinglinyiyue.cn</a></p>
-    </div>
-    <div class="facts">
-      <dl>
-        <dt>Company</dt><dd>Hangzhou Jinglin Yiyue Technology Co., Ltd.</dd>
-        <dt>Based in</dt><dd>Hangzhou, China</dd>
-        <dt>Flagship product</dt><dd>One Project Home (open source)</dd>
-        <dt>Contact</dt><dd><a href="mailto:pengyicai@jinglinyiyue.cn">pengyicai@jinglinyiyue.cn</a></dd>
-        <dt>Source code</dt><dd><a href="https://github.com/pengyicai203-gif/one-project-home">github.com/pengyicai203-gif/one-project-home</a></dd>
-      </dl>
+<section class="dark" id="privacy">
+  <div class="wrap reveal">
+    <h2>Some files AI should never see.</h2>
+    <p class="sub">A layered vault draws the line in the filesystem itself — not in a prompt you hope the model remembers.</p>
+    <div class="vault">
+      <div class="vault-card">
+        <span class="tag tag-share">Outer vault</span>
+        <h3>Shareable, on your terms</h3>
+        <p>Files you may authorize, one at a time: per file, per tool, per purpose, time-limited. An AI can request access — it can never grant it to itself.</p>
+      </div>
+      <div class="vault-card">
+        <span class="tag tag-never">Inner vault</span>
+        <h3>Never visible to AI</h3>
+        <p>The inner zone is simply not there as far as any tool is concerned. Passwords never enter model context — filling happens through your system keychain or browser, confirmed by you.</p>
+      </div>
     </div>
   </div>
 </section>
+
+<div class="wrap">
+  <section id="company" class="reveal">
+    <h2>About the company</h2>
+    <div class="company">
+      <div>
+        <p><strong>Hangzhou Jinglin Yiyue Technology Co., Ltd.</strong> is an independent software studio based in Hangzhou, China. We build practical AI-era tools for individuals and small teams — software that respects your files, your budget and your privacy.</p>
+        <p>One Project Home is our flagship open-source product, developed in public on GitHub under the Apache-2.0 license. We believe the boring layer of AI work — filing, indexing, permissions — should be local, deterministic and free, so people can spend their model budget on creating.</p>
+        <p>Questions, partnerships or press: <a href="mailto:pengyicai@jinglinyiyue.cn">pengyicai@jinglinyiyue.cn</a></p>
+      </div>
+      <div class="facts">
+        <dl>
+          <dt>Company</dt><dd>Hangzhou Jinglin Yiyue Technology Co., Ltd.</dd>
+          <dt>Based in</dt><dd>Hangzhou, China</dd>
+          <dt>Flagship product</dt><dd>One Project Home (open source)</dd>
+          <dt>Contact</dt><dd><a href="mailto:pengyicai@jinglinyiyue.cn">pengyicai@jinglinyiyue.cn</a></dd>
+          <dt>Source code</dt><dd><a href="https://github.com/pengyicai203-gif/one-project-home">github.com/pengyicai203-gif/one-project-home</a></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <div class="closing reveal">
+    <h2>Give every project a home.</h2>
+    <p class="sub">Free, open source, and running on your own machine in minutes.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/pengyicai203-gif/one-project-home/releases">Get v0.1.5 for Mac or Windows</a>
+      <a class="btn btn-ghost" href="https://github.com/pengyicai203-gif/one-project-home/blob/main/README.en.md">Read the documentation</a>
+    </div>
+  </div>
+</div>
 </main>
 
 <footer>
-  <div>© 2026 Hangzhou Jinglin Yiyue Technology Co., Ltd.</div>
-  <div>One Project Home is free and open source under Apache-2.0.</div>
+  <div class="wrap foot">
+    <div>© 2026 Hangzhou Jinglin Yiyue Technology Co., Ltd.</div>
+    <div>One Project Home is free and open source under Apache-2.0.</div>
+  </div>
 </footer>
-</div>
+
+<script>
+// Interactive demo: switching tools shows the same index answering each one.
+var logs = {
+  "Claude Code": [
+    ["ok","✓"," index query → projects/my-project/"],
+    ["ok","✓"," 3 files filed since last session"],
+    ["zero","0"," model calls spent on filing"]
+  ],
+  "Codex": [
+    ["ok","✓"," index query → projects/my-project/"],
+    ["ok","✓"," same workspace, same paths"],
+    ["zero","0"," model calls spent on filing"]
+  ],
+  "Cursor": [
+    ["ok","✓"," index query → projects/my-project/"],
+    ["ok","✓"," deliverables/ up to date"],
+    ["zero","0"," model calls spent on filing"]
+  ]
+};
+var list = document.getElementById("logLines");
+function render(tool){
+  list.innerHTML = logs[tool].map(function(r){
+    return '<li><span class="'+r[0]+'">'+r[1]+"</span>"+r[2]+"</li>";
+  }).join("");
+}
+document.querySelectorAll(".tool").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    document.querySelectorAll(".tool").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+    btn.setAttribute("aria-pressed","true");
+    render(btn.dataset.tool);
+  });
+});
+render("Claude Code");
+
+// One reveal pass as sections arrive.
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+</script>
 </body>
 </html>
