@@ -1,0 +1,8 @@
+# One Project Home — Jinglin Yiyue Technology
+
+> One Project Home is a free, open-source (Apache-2.0) local file butler by Hangzhou Jinglin Yiyue Technology Co., Ltd. (Hangzhou, China). One workspace per project for every AI tool; filing, indexing and bookkeeping are done by deterministic local code at zero model-token cost; a layered sensitive vault keeps private files out of AI reach.
+
+- Product: https://jinglinyiyue.cn/
+- Source: https://github.com/pengyicai203-gif/one-project-home
+- Downloads (macOS & Windows): https://github.com/pengyicai203-gif/one-project-home/releases
+- Contact: pengyicai@jinglinyiyue.cn
