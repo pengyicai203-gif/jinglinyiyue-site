@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>One Project Home — Jinglin Yiyue Technology</title>
-<meta name="description" content="One Project Home is a free, open-source local file butler: one workspace per project for every AI tool, with file chores done by deterministic local code — no model tokens burned. By Hangzhou Jinglin Yiyue Technology Co., Ltd.">
+<title>One Project Home — Jinglin Yiyue</title>
+<meta name="description" content="One Project Home is a free, open-source local file butler: one workspace per project for every AI tool, with file chores done by deterministic local code — no model tokens burned. By Hangzhou Jinglin Yiyue Co., Ltd.">
 <link rel="canonical" href="https://jinglinyiyue.cn/">
 <meta property="og:title" content="One Project Home">
 <meta property="og:description" content="One workspace per project. Every AI tool works inside it. File chores cost zero model tokens.">
@@ -38,6 +38,10 @@ nav a{text-decoration:none;color:var(--muted);font-size:15px}
 nav a:hover{color:var(--ink)}
 nav a.nav-cta{color:#fff;background:var(--ink);padding:8px 16px;border-radius:99px;font-weight:600}
 nav a.nav-cta:hover{background:var(--pine-deep)}
+
+
+.lang-btn{font:600 14px/1 inherit;padding:8px 14px;border-radius:99px;border:1px solid #c9cdc2;background:transparent;color:var(--ink);cursor:pointer}
+.lang-btn:hover{border-color:var(--ink)}
 
 /* hero — Apple lesson: one statement, huge, centered, nothing competing */
 .hero{text-align:center;padding:118px 0 0}
@@ -122,6 +126,27 @@ h2{font-size:clamp(34px,4.6vw,56px);line-height:1.08;letter-spacing:-.028em;font
 .facts a{color:var(--pine-deep);text-decoration:none}
 .facts a:hover{text-decoration:underline}
 
+
+/* download + release notes */
+.dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:56px}
+.dl-card{border:1px solid var(--line);border-radius:var(--radius);padding:36px;background:var(--white)}
+.dl-card h3{margin:0 0 8px;font-size:24px;letter-spacing:-.015em}
+.dl-card p{margin:0 0 24px;color:var(--muted);font-size:15.5px}
+.dl-card .sha{font:12px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#9aa39c;word-break:break-all;margin-top:18px}
+.rel{margin-top:72px}
+.rel h3{font-size:26px;letter-spacing:-.02em;margin:0 0 8px}
+.rel details{border-bottom:1px solid var(--line);padding:22px 0}
+.rel summary{cursor:pointer;font-weight:680;font-size:18px;list-style:none}
+.rel summary::-webkit-details-marker{display:none}
+.rel summary .rel-date{color:var(--muted);font-weight:500;font-size:15px;margin-left:12px}
+.rel summary .rel-latest{color:var(--pine);font-size:13px;font-weight:700;margin-left:12px}
+.rel ul{margin:16px 0 0;padding-left:22px;color:var(--muted)}
+.rel li{margin:6px 0}
+.rel .rel-dl{margin:16px 0 0;font-size:15px}
+.rel .rel-dl a{color:var(--pine-deep);font-weight:650;text-decoration:none;margin-right:22px}
+.rel .rel-dl a:hover{text-decoration:underline}
+@media(max-width:860px){.dl-grid{grid-template-columns:1fr}}
+
 /* closing */
 .closing{text-align:center;padding:130px 0}
 .closing h2{margin-left:auto;margin-right:auto}
@@ -151,7 +176,7 @@ footer a:hover{color:var(--ink)}
 }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"One Project Home","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS, Windows, Linux","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://www.apache.org/licenses/LICENSE-2.0","url":"https://jinglinyiyue.cn/","downloadUrl":"https://github.com/pengyicai203-gif/one-project-home/releases","author":{"@type":"Organization","name":"Hangzhou Jinglin Yiyue Technology Co., Ltd.","email":"pengyicai@jinglinyiyue.cn","address":{"@type":"PostalAddress","addressLocality":"Hangzhou","addressCountry":"CN"}}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"One Project Home","applicationCategory":"UtilitiesApplication","operatingSystem":"macOS, Windows, Linux","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://www.apache.org/licenses/LICENSE-2.0","url":"https://jinglinyiyue.cn/","downloadUrl":"https://github.com/pengyicai203-gif/one-project-home/releases","author":{"@type":"Organization","name":"Hangzhou Jinglin Yiyue Co., Ltd.","email":"pengyicai@jinglinyiyue.cn","address":{"@type":"PostalAddress","addressLocality":"Hangzhou","addressCountry":"CN"}}}
 </script>
 </head>
 <body>
@@ -160,14 +185,15 @@ footer a:hover{color:var(--ink)}
   <div class="wrap nav">
     <a class="brand" href="/">
       <svg class="mark" viewBox="0 0 26 26" aria-hidden="true"><rect x="1.5" y="1.5" width="23" height="23" rx="6" fill="none" stroke="#0e5c4d" stroke-width="2"/><path d="M7 19V10.5L13 6l6 4.5V19" fill="none" stroke="#101613" stroke-width="2" stroke-linejoin="round"/><circle cx="13" cy="14.5" r="1.8" fill="#b97a1a"/></svg>
-      Jinglin Yiyue Technology
+      <span data-i18n="brand">Jinglin Yiyue</span>
     </a>
     <nav>
-      <a href="#product">Product</a>
-      <a href="#privacy">Privacy</a>
-      <a href="#company">Company</a>
+      <a href="#product" data-i18n="navProduct">Product</a>
+      <a href="#privacy" data-i18n="navPrivacy">Privacy</a>
+      <a href="#company" data-i18n="navCompany">Company</a>
       <a href="https://github.com/pengyicai203-gif/one-project-home">GitHub</a>
-      <a class="nav-cta" href="https://github.com/pengyicai203-gif/one-project-home/releases">Download</a>
+      <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language / 切换语言">中文</button>
+      <a class="nav-cta" href="#download" data-i18n="navDownload">Download</a>
     </nav>
   </div>
 </header>
@@ -175,36 +201,36 @@ footer a:hover{color:var(--ink)}
 <main>
 <div class="wrap">
   <div class="hero">
-    <p class="kicker">One Project Home</p>
-    <h1>One project. One home.<br><span class="quiet">Every AI tool inside it.</span></h1>
-    <p class="lede">A free, open-source file butler for everyday computers. <strong>One workspace per project</strong> for all your AI tools — filing, indexing and bookkeeping done by deterministic local code, so your model budget goes to real work, not to finding files.</p>
+    <p class="kicker" data-i18n="kicker">One Project Home</p>
+    <h1 data-i18n="h1">One project. One home.<br><span class="quiet">Every AI tool inside it.</span></h1>
+    <p class="lede" data-i18n="lede">A free, open-source file butler for everyday computers. <strong>One workspace per project</strong> for all your AI tools — filing, indexing and bookkeeping done by deterministic local code, so your model budget goes to real work, not to finding files.</p>
     <div class="cta">
-      <a class="btn btn-primary" href="https://github.com/pengyicai203-gif/one-project-home/releases">Download free</a>
-      <a class="btn btn-ghost" href="https://github.com/pengyicai203-gif/one-project-home">View source on GitHub</a>
+      <a class="btn btn-primary" href="#download" data-i18n="ctaDownload">Download free</a>
+      <a class="btn btn-ghost" href="https://github.com/pengyicai203-gif/one-project-home" data-i18n="ctaSource">View source on GitHub</a>
     </div>
-    <p class="meta">Version 0.1.5 &nbsp;·&nbsp; macOS &amp; Windows &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Runs locally, no account</p>
+    <p class="meta" data-i18n="meta">Version 0.1.5 &nbsp;·&nbsp; macOS &amp; Windows &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Runs locally, no account</p>
 
     <div class="stage reveal">
       <div class="window">
         <div class="window-bar">
           <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-          <span class="window-title">AI-Workspace — one home per project</span>
+          <span class="window-title" data-i18n="windowTitle">AI-Workspace — one home per project</span>
         </div>
         <div class="window-body">
           <div class="tree" aria-label="Example workspace layout"><b>AI-Workspace/</b>
   projects/
-    <b>my-project/</b>       <span class="note">the one workspace</span>
+    <b>my-project/</b>       <span class="note" data-i18n="tree1">the one workspace</span>
       assets/  work/  deliverables/
       docs/  downloads/  archive/
     another-project/
-  pending/             <span class="note">unclear? never guessed</span>
-  duplicates/          <span class="note">one copy kept</span>
-  <b>sensitive-vault/</b>     <span class="note">AI stays out</span>
+  pending/             <span class="note" data-i18n="tree2">unclear? never guessed</span>
+  duplicates/          <span class="note" data-i18n="tree3">one copy kept</span>
+  <b>sensitive-vault/</b>     <span class="note" data-i18n="tree4">AI stays out</span>
     outer/  inner/
-  <span class="dim">.index/              single source of truth</span></div>
+  <span class="dim" data-i18n="tree5">.index/              single source of truth</span></div>
           <div class="log">
-            <h3>Whichever tool you open next</h3>
-            <p>It finds the project through the index — no re-scanning your disk, no tokens spent on filing.</p>
+            <h3 data-i18n="logH">Whichever tool you open next</h3>
+            <p data-i18n="logP">It finds the project through the index — no re-scanning your disk, no tokens spent on filing.</p>
             <div class="tools" role="group" aria-label="Choose an AI tool">
               <button class="tool" aria-pressed="true" data-tool="Claude Code">Claude Code</button>
               <button class="tool" aria-pressed="false" data-tool="Codex">Codex</button>
@@ -214,38 +240,38 @@ footer a:hover{color:var(--ink)}
           </div>
         </div>
       </div>
-      <p class="stage-caption">Plain folders, plain names. Readable in Finder or Explorer — with or without our software.</p>
+      <p class="stage-caption" data-i18n="caption">Plain folders, plain names. Readable in Finder or Explorer — with or without our software.</p>
     </div>
   </div>
 
   <div class="numbers reveal">
     <div class="numbers-grid">
-      <div><span class="big">1</span><span class="num-label">workspace per project, shared by every AI tool</span></div>
-      <div><span class="big">0</span><span class="num-label">model calls spent on filing, indexing and bookkeeping</span></div>
-      <div><span class="big">$0</span><span class="num-label">free and open source under Apache-2.0, forever</span></div>
-      <div><span class="big">100<small>%</small></span><span class="num-label">local — your files never leave your computer</span></div>
+      <div><span class="big">1</span><span class="num-label" data-i18n="num1">workspace per project, shared by every AI tool</span></div>
+      <div><span class="big">0</span><span class="num-label" data-i18n="num2">model calls spent on filing, indexing and bookkeeping</span></div>
+      <div><span class="big">$0</span><span class="num-label" data-i18n="num3">free and open source under Apache-2.0, forever</span></div>
+      <div><span class="big">100<small>%</small></span><span class="num-label" data-i18n="num4">local — your files never leave your computer</span></div>
     </div>
   </div>
 
   <section id="product" class="reveal">
-    <h2>Your AI tools are brilliant. Your folders are chaos.</h2>
-    <p class="sub">Downloads here, exports there, a different folder for every tool. Each new session burns tokens re-scanning your disk to find yesterday's work — and sensitive files sit one careless prompt away from exposure. One Project Home fixes the filing layer underneath all of it.</p>
+    <h2 data-i18n="prodH">Your AI tools are brilliant. Your folders are chaos.</h2>
+    <p class="sub" data-i18n="prodSub">Downloads here, exports there, a different folder for every tool. Each new session burns tokens re-scanning your disk to find yesterday's work — and sensitive files sit one careless prompt away from exposure. One Project Home fixes the filing layer underneath all of it.</p>
     <div class="rows">
       <div class="row">
-        <h3>Organized by project, not by tool</h3>
-        <p>Each project has exactly one workspace. Whichever tool created a file first, <strong>every other tool reads and writes in the same place.</strong> Set the rule once; downloads and cloud artifacts are matched and filed automatically.</p>
+        <h3 data-i18n="row1H">Organized by project, not by tool</h3>
+        <p data-i18n="row1P">Each project has exactly one workspace. Whichever tool created a file first, <strong>every other tool reads and writes in the same place.</strong> Set the rule once; downloads and cloud artifacts are matched and filed automatically.</p>
       </div>
       <div class="row">
-        <h3>Chores cost zero model calls</h3>
-        <p>Watching, filing, deduplication and path bookkeeping run as <strong>deterministic local code</strong> — the kind of work a program should do, not a model. AI tools query a compact index and go straight to the file.</p>
+        <h3 data-i18n="row2H">Chores cost zero model calls</h3>
+        <p data-i18n="row2P">Watching, filing, deduplication and path bookkeeping run as <strong>deterministic local code</strong> — the kind of work a program should do, not a model. AI tools query a compact index and go straight to the file.</p>
       </div>
       <div class="row">
-        <h3>Ambiguous? It asks. It never guesses.</h3>
-        <p>Anything that can't be matched with confidence waits in a pending folder for your call. <strong>Every move is recorded and can be undone.</strong> Nothing is silently relocated, renamed or deleted.</p>
+        <h3 data-i18n="row3H">Ambiguous? It asks. It never guesses.</h3>
+        <p data-i18n="row3P">Anything that can't be matched with confidence waits in a pending folder for your call. <strong>Every move is recorded and can be undone.</strong> Nothing is silently relocated, renamed or deleted.</p>
       </div>
       <div class="row">
-        <h3>Built for ordinary computers</h3>
-        <p>No GPU, no cloud account, no subscription. An MCP server lets tools like Claude Code, Codex and Cursor query the index directly, and a browser extension fills passwords so <strong>credentials never enter the model at all.</strong></p>
+        <h3 data-i18n="row4H">Built for ordinary computers</h3>
+        <p data-i18n="row4P">No GPU, no cloud account, no subscription. An MCP server lets tools like Claude Code, Codex and Cursor query the index directly, and a browser extension fills passwords so <strong>credentials never enter the model at all.</strong></p>
       </div>
     </div>
   </section>
@@ -253,18 +279,18 @@ footer a:hover{color:var(--ink)}
 
 <section class="dark" id="privacy">
   <div class="wrap reveal">
-    <h2>Some files AI should never see.</h2>
-    <p class="sub">A layered vault draws the line in the filesystem itself — not in a prompt you hope the model remembers.</p>
+    <h2 data-i18n="privH">Some files AI should never see.</h2>
+    <p class="sub" data-i18n="privSub">A layered vault draws the line in the filesystem itself — not in a prompt you hope the model remembers.</p>
     <div class="vault">
       <div class="vault-card">
-        <span class="tag tag-share">Outer vault</span>
-        <h3>Shareable, on your terms</h3>
-        <p>Files you may authorize, one at a time: per file, per tool, per purpose, time-limited. An AI can request access — it can never grant it to itself.</p>
+        <span class="tag tag-share" data-i18n="outerTag">Outer vault</span>
+        <h3 data-i18n="outerH">Shareable, on your terms</h3>
+        <p data-i18n="outerP">Files you may authorize, one at a time: per file, per tool, per purpose, time-limited. An AI can request access — it can never grant it to itself.</p>
       </div>
       <div class="vault-card">
-        <span class="tag tag-never">Inner vault</span>
-        <h3>Never visible to AI</h3>
-        <p>The inner zone is simply not there as far as any tool is concerned. Passwords never enter model context — filling happens through your system keychain or browser, confirmed by you.</p>
+        <span class="tag tag-never" data-i18n="innerTag">Inner vault</span>
+        <h3 data-i18n="innerH">Never visible to AI</h3>
+        <p data-i18n="innerP">The inner zone is simply not there as far as any tool is concerned. Passwords never enter model context — filling happens through your system keychain or browser, confirmed by you.</p>
       </div>
     </div>
   </div>
@@ -272,31 +298,168 @@ footer a:hover{color:var(--ink)}
 
 <div class="wrap">
   <section id="company" class="reveal">
-    <h2>About the company</h2>
+    <h2 data-i18n="compH">About the company</h2>
     <div class="company">
       <div>
-        <p><strong>Hangzhou Jinglin Yiyue Technology Co., Ltd.</strong> is an independent software studio based in Hangzhou, China. We build practical AI-era tools for individuals and small teams — software that respects your files, your budget and your privacy.</p>
-        <p>One Project Home is our flagship open-source product, developed in public on GitHub under the Apache-2.0 license. We believe the boring layer of AI work — filing, indexing, permissions — should be local, deterministic and free, so people can spend their model budget on creating.</p>
-        <p>Questions, partnerships or press: <a href="mailto:pengyicai@jinglinyiyue.cn">pengyicai@jinglinyiyue.cn</a></p>
+        <p data-i18n="compP1"><strong>Hangzhou Jinglin Yiyue Co., Ltd.</strong> is an independent software studio based in Hangzhou, China. We build practical AI-era tools for individuals and small teams — software that respects your files, your budget and your privacy.</p>
+        <p data-i18n="compP2">One Project Home is our flagship open-source product, developed in public on GitHub under the Apache-2.0 license. We believe the boring layer of AI work — filing, indexing, permissions — should be local, deterministic and free, so people can spend their model budget on creating.</p>
+        <p data-i18n="compP3">Questions, partnerships or press: <a href="mailto:pengyicai@jinglinyiyue.cn">pengyicai@jinglinyiyue.cn</a></p>
       </div>
       <div class="facts">
         <dl>
-          <dt>Company</dt><dd>Hangzhou Jinglin Yiyue Technology Co., Ltd.</dd>
-          <dt>Based in</dt><dd>Hangzhou, China</dd>
-          <dt>Flagship product</dt><dd>One Project Home (open source)</dd>
-          <dt>Contact</dt><dd><a href="mailto:pengyicai@jinglinyiyue.cn">pengyicai@jinglinyiyue.cn</a></dd>
-          <dt>Source code</dt><dd><a href="https://github.com/pengyicai203-gif/one-project-home">github.com/pengyicai203-gif/one-project-home</a></dd>
+          <dt data-i18n="factCompanyK">Company</dt><dd data-i18n="factCompanyV">Hangzhou Jinglin Yiyue Co., Ltd.</dd>
+          <dt data-i18n="factBasedK">Based in</dt><dd data-i18n="factBasedV">Hangzhou, China</dd>
+          <dt data-i18n="factFlagK">Flagship product</dt><dd data-i18n="factFlagV">One Project Home (open source)</dd>
+          <dt data-i18n="factContactK">Contact</dt><dd><a href="mailto:pengyicai@jinglinyiyue.cn">pengyicai@jinglinyiyue.cn</a></dd>
+          <dt data-i18n="factSourceK">Source code</dt><dd><a href="https://github.com/pengyicai203-gif/one-project-home">github.com/pengyicai203-gif/one-project-home</a></dd>
         </dl>
       </div>
     </div>
   </section>
 
+
+  <section id="download" class="reveal">
+    <h2 data-i18n="dlH">Download</h2>
+    <p class="sub" data-i18n="dlSub">Latest release v0.1.5, free under Apache-2.0. Requires Python 3.9+. Packages are served directly from GitHub Releases.</p>
+    <div class="dl-grid">
+      <div class="dl-card">
+        <h3>macOS</h3>
+        <p data-i18n="dlMacP">One Project Home v0.1.5 for Mac · 622,369 bytes · ZIP</p>
+        <a class="btn btn-primary" href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.5/one-project-home-0.1.5-macos.zip" data-i18n="dlMacBtn">Download for Mac</a>
+        <p class="sha">SHA-256 2c2b1dc39d644fc7905aa1b954c2f94865ef6e06ef7948e3ab77cb7211654588</p>
+      </div>
+      <div class="dl-card">
+        <h3>Windows</h3>
+        <p data-i18n="dlWinP">One Project Home v0.1.5 for Windows · 620,230 bytes · ZIP</p>
+        <a class="btn btn-primary" href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.5/one-project-home-0.1.5-windows.zip" data-i18n="dlWinBtn">Download for Windows</a>
+        <p class="sha">SHA-256 073f37f2e21847284d40643f1ab3b6baea32d7b5071941b3184235fb14a4fdfb</p>
+      </div>
+    </div>
+
+    <div class="rel">
+      <h3 data-i18n="relH">Release notes</h3>
+      <p class="sub" data-i18n="relSub">Every version, newest first. Full notes and checksums live on GitHub Releases.</p>
+
+      <div data-langblock="en">
+      <details open>
+        <summary>v0.1.5<span class="rel-date">Dec 28, 2026</span><span class="rel-latest">LATEST</span></summary>
+        <ul>
+          <li>Single external-drive management: set the rule once; files move out and come back automatically, with checks, conflict stops and rollback.</li>
+          <li>Personal-file auto-classification for Desktop, Downloads, Documents and home folder — by name and time only, never file contents.</li>
+          <li>Separate Mac and Windows packages from the same core.</li>
+          <li>Disk-space monitoring and analysis: large files, duplicates, cache suggestions, per-project usage.</li>
+          <li>Lightweight project context summaries generated locally, so AI reads the summary first.</li>
+          <li>Project snapshots and rollback; file tags and favorites (22 MCP tools); full GUI entries.</li>
+          <li>Not yet verified: physical external-drive unplug on Mac, physical Windows machine, cross-machine migration.</li>
+        </ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.5/one-project-home-0.1.5-macos.zip">Mac ZIP</a><a href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.5/one-project-home-0.1.5-windows.zip">Windows ZIP</a><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.5">Full notes on GitHub</a></p>
+      </details>
+      <details>
+        <summary>v0.1.4<span class="rel-date">Dec 27, 2026</span></summary>
+        <ul>
+          <li>Project passport (F06): open-format export, validation, import preview and confirmation; conflicts are rejected.</li>
+          <li>Fixed recursive archiving to preserve the complete project tree.</li>
+          <li>Re-ran 7/7 on a real Mac. Not verified: cross-machine, NAS, Windows.</li>
+        </ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.4/one-project-home-0.1.4-installer.zip">Installer ZIP</a><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.4">Full notes on GitHub</a></p>
+      </details>
+      <details>
+        <summary>v0.1.3<span class="rel-date">Dec 27, 2026</span></summary>
+        <ul>
+          <li>Project relay records so a different AI tool can pick up where the last one left off (18 MCP tools).</li>
+          <li>One-prompt AI setup guide; Orca ADE adapter; Python 3.9 compatibility fixes.</li>
+          <li>Validated Codex → Cursor relay on a real Mac. Windows/Edge/Firefox not yet validated.</li>
+        </ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.3/one-project-home-0.1.3-installer.zip">Installer ZIP</a><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.3">Full notes on GitHub</a></p>
+      </details>
+      <details>
+        <summary>v0.1.2<span class="rel-date">Dec 27, 2026</span></summary>
+        <ul><li>Installer update with a 30-second real demo video attached to the release.</li></ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.2/one-project-home-0.1.2-installer.zip">Installer ZIP</a><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.2">Full notes on GitHub</a></p>
+      </details>
+      <details>
+        <summary>v0.1.1<span class="rel-date">Dec 27, 2026</span></summary>
+        <ul>
+          <li>Security hardening: 87 adversarial tests, 10 classes of vulnerabilities fixed.</li>
+          <li>Performance: ingesting 1,000 files from ~45s down to ~1.3s.</li>
+          <li>Complete English documentation and testing report. No package attached to this release.</li>
+        </ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.1">Release page on GitHub</a></p>
+      </details>
+      <details>
+        <summary>v0.1.0<span class="rel-date">Dec 27, 2026</span></summary>
+        <ul>
+          <li>First public release: auto-archiving downloads into projects, index-first lookup, sensitive-file vault (AES-256-GCM), MCP tools, local GUI, browser and VS Code extensions.</li>
+          <li>Verified on macOS; Windows, Edge, Firefox not yet verified. No package attached to this release.</li>
+        </ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.0">Release page on GitHub</a></p>
+      </details>
+      </div>
+
+      <div data-langblock="zh" style="display:none">
+      <details open>
+        <summary>v0.1.5<span class="rel-date">2026年12月28日</span><span class="rel-latest">最新版</span></summary>
+        <ul>
+          <li>单外接盘自动管理：一次设定规则，文件自动移到外接盘、需要时自动拉回；执行前校验，冲突整批停下，失败回滚。</li>
+          <li>个人文件自动分类：桌面、下载、文稿、用户目录自动归类；只看文件名和时间，不读内容。</li>
+          <li>Mac / Windows 双版本：同一核心，两个安装包。</li>
+          <li>磁盘空间监控与空间分析：大文件排行、重复文件检测、缓存清理建议、项目占用排行。</li>
+          <li>轻量上下文：项目状态摘要本地生成，AI 先读摘要。</li>
+          <li>项目快照与回滚；文件标签与收藏（MCP 共 22 个工具）；图形界面入口齐全。</li>
+          <li>未验证：Mac 物理外接盘拔插、Windows 物理真机、跨机迁移。</li>
+        </ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.5/one-project-home-0.1.5-macos.zip">Mac 版 ZIP</a><a href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.5/one-project-home-0.1.5-windows.zip">Windows 版 ZIP</a><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.5">GitHub 完整公告</a></p>
+      </details>
+      <details>
+        <summary>v0.1.4<span class="rel-date">2026年12月27日</span></summary>
+        <ul>
+          <li>新增项目护照（F06）：开放格式导出、校验、导入预览、确认，冲突时拒绝。</li>
+          <li>修复递归归档，保留完整项目树。</li>
+          <li>Mac 实机复跑 7/7。未验证：跨机、NAS、Windows。</li>
+        </ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.4/one-project-home-0.1.4-installer.zip">安装包 ZIP</a><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.4">GitHub 完整公告</a></p>
+      </details>
+      <details>
+        <summary>v0.1.3<span class="rel-date">2026年12月27日</span></summary>
+        <ul>
+          <li>新增项目接力包：换 AI 工具读接力记录接手（MCP 共 18 个工具）。</li>
+          <li>新增让 AI 一次性帮你配置的提示词；Orca ADE 适配；修复 Python 3.9 兼容。</li>
+          <li>Mac 实机验证 Codex → Cursor 双工具接力。未验证 Windows/Edge/Firefox。</li>
+        </ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.3/one-project-home-0.1.3-installer.zip">安装包 ZIP</a><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.3">GitHub 完整公告</a></p>
+      </details>
+      <details>
+        <summary>v0.1.2<span class="rel-date">2026年12月27日</span></summary>
+        <ul><li>安装包更新，Release 附 30 秒真实演示视频。</li></ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/download/v0.1.2/one-project-home-0.1.2-installer.zip">安装包 ZIP</a><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.2">GitHub 完整公告</a></p>
+      </details>
+      <details>
+        <summary>v0.1.1<span class="rel-date">2026年12月27日</span></summary>
+        <ul>
+          <li>安全加固：87 项安全对抗测试，修复 10 类漏洞。</li>
+          <li>性能提升：导入 1000 个文件由约 45 秒降至约 1.3 秒。</li>
+          <li>完整英文文档与测试报告。本版 Release 无安装包附件。</li>
+        </ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.1">GitHub 发布页</a></p>
+      </details>
+      <details>
+        <summary>v0.1.0<span class="rel-date">2026年12月27日</span></summary>
+        <ul>
+          <li>首个公开版本：下载自动归档进项目、索引优先查找、敏感文件保险库（AES-256-GCM）、MCP 工具、本地图形界面、浏览器与 VS Code 插件。</li>
+          <li>macOS 已验证；Windows、Edge、Firefox 未验证。本版 Release 无安装包附件。</li>
+        </ul>
+        <p class="rel-dl"><a href="https://github.com/pengyicai203-gif/one-project-home/releases/tag/v0.1.0">GitHub 发布页</a></p>
+      </details>
+      </div>
+    </div>
+  </section>
+
   <div class="closing reveal">
-    <h2>Give every project a home.</h2>
-    <p class="sub">Free, open source, and running on your own machine in minutes.</p>
+    <h2 data-i18n="closeH">Give every project a home.</h2>
+    <p class="sub" data-i18n="closeSub">Free, open source, and running on your own machine in minutes.</p>
     <div class="cta">
-      <a class="btn btn-primary" href="https://github.com/pengyicai203-gif/one-project-home/releases">Get v0.1.5 for Mac or Windows</a>
-      <a class="btn btn-ghost" href="https://github.com/pengyicai203-gif/one-project-home/blob/main/README.en.md">Read the documentation</a>
+      <a class="btn btn-primary" href="#download" data-i18n="closeCta">Get v0.1.5 for Mac or Windows</a>
+      <a class="btn btn-ghost" id="docLink" href="https://github.com/pengyicai203-gif/one-project-home/blob/main/README.en.md" data-i18n="closeDoc">Read the documentation</a>
     </div>
   </div>
 </div>
@@ -304,33 +467,139 @@ footer a:hover{color:var(--ink)}
 
 <footer>
   <div class="wrap foot">
-    <div>© 2026 Hangzhou Jinglin Yiyue Technology Co., Ltd.</div>
-    <div>One Project Home is free and open source under Apache-2.0.</div>
+    <div data-i18n="foot1">© 2026 Hangzhou Jinglin Yiyue Co., Ltd.</div>
+    <div data-i18n="foot2">One Project Home is free and open source under Apache-2.0.</div>
   </div>
 </footer>
 
 <script>
+
+// Bilingual toggle: English is captured from the page itself, Chinese below.
+var zh = {
+  brand: "静霖易悦",
+  navProduct: "产品", navPrivacy: "隐私", navCompany: "公司", navDownload: "下载",
+  kicker: "One Project Home",
+  h1: '一个项目，一个家。<br><span class="quiet">所有 AI 工具都在里面。</span>',
+  lede: '一款免费、开源的文件管家，为普通电脑而造。<strong>每个项目一个工作区</strong>，供你的所有 AI 工具共用——整理、索引和记账由确定性的本地代码完成，让你的模型预算花在真正的工作上，而不是找文件上。',
+  ctaDownload: "免费下载", ctaSource: "在 GitHub 查看源码",
+  meta: "版本 0.1.5 &nbsp;·&nbsp; macOS 与 Windows &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; 本地运行，无需账号",
+  windowTitle: "AI-Workspace — 每个项目一个家",
+  tree1: "唯一工作区", tree2: "不确定？绝不乱猜", tree3: "只保留一份",
+  tree4: "AI 不得进入", tree5: ".index/              唯一事实来源",
+  logH: "无论你接下来打开哪个工具",
+  logP: "它通过索引找到项目——不用重新扫描硬盘，也不用把词元花在整理文件上。",
+  caption: "普通文件夹、普通命名。在访达或文件资源管理器里都能看懂——用不用我们的软件都一样。",
+  num1: "个工作区对应一个项目，所有 AI 工具共用",
+  num2: "次模型调用用于整理、索引和记账",
+  num3: "免费开源，采用 Apache-2.0 许可证，永久免费",
+  num4: "本地运行——你的文件永不离开你的电脑",
+  prodH: "你的 AI 工具很聪明，你的文件夹却一团糟。",
+  prodSub: "下载在这里，导出在那里，每个工具一个文件夹。每次新会话都要烧词元重新扫描硬盘，找昨天的工作——敏感文件离一次不小心的提示词暴露只有一步之遥。One Project Home 修好这一切之下的文件整理层。",
+  row1H: "按项目整理，不按工具分",
+  row1P: "每个项目有且只有一个工作区。无论哪个工具先创建了文件，<strong>其他所有工具都在同一个地方读写。</strong>规则只定一次；下载文件和云端产物会自动匹配并归档。",
+  row2H: "杂活不消耗模型调用",
+  row2P: "盯守、归档、去重和路径记账都由<strong>确定性的本地代码</strong>运行——这是程序该做的工作，不是模型该做的。AI 工具查询紧凑的索引，直达文件。",
+  row3H: "不确定？它会问，绝不乱猜。",
+  row3P: "无法有把握匹配的文件会留在待处理文件夹，等你决定。<strong>每一次移动都有记录、可以撤销。</strong>没有任何文件会被悄悄搬走、改名或删除。",
+  row4H: "为普通电脑而造",
+  row4P: "无需显卡、无需云端账号、无需订阅。MCP 服务器让 Claude Code、Codex、Cursor 等工具直接查询索引，浏览器插件负责填写密码，让<strong>凭据根本不进入模型。</strong>",
+  privH: "有些文件，AI 永不该看见。",
+  privSub: "分层保险库把界线画在文件系统本身里——而不是写在一条你只能祈祷模型记得的提示词里。",
+  outerTag: "外区", outerH: "可分享，由你决定",
+  outerP: "你可以授权的文件，一次一个：按文件、按工具、按用途、限时授权。AI 可以请求访问——但永远不能给自己授权。",
+  innerTag: "内区", innerH: "AI 永不可见",
+  innerP: "对任何工具来说，内区就像不存在一样。密码永不进入模型上下文——填写通过你的系统钥匙串或浏览器完成，并由你确认。",
+  compH: "关于公司",
+  compP1: "<strong>杭州静霖易悦有限责任公司</strong>是一家位于中国杭州的独立软件工作室。我们为个人和小团队打造实用的 AI 时代工具——尊重你的文件、你的预算和你的隐私的软件。",
+  compP2: "One Project Home 是我们的旗舰开源产品，在 GitHub 上以 Apache-2.0 许可证公开开发。我们相信 AI 工作的枯燥层——整理、索引、权限——应该是本地的、确定性的、免费的，这样人们才能把模型预算花在创造上。",
+  compP3: '问题、合作或媒体：<a href="mailto:pengyicai@jinglinyiyue.cn">pengyicai@jinglinyiyue.cn</a>',
+  factCompanyK: "公司", factCompanyV: "杭州静霖易悦有限责任公司",
+  factBasedK: "所在地", factBasedV: "中国杭州",
+  factFlagK: "旗舰产品", factFlagV: "One Project Home（开源）",
+  factContactK: "联系方式", factSourceK: "源代码",
+  closeH: "给每个项目一个家。",
+  closeSub: "免费、开源，几分钟就在你自己的电脑上运行。",
+  closeCta: "下载 Mac 或 Windows 版 v0.1.5", closeDoc: "阅读文档",
+  dlH: "下载",
+  dlSub: "最新版 v0.1.5，Apache-2.0 免费开源。需要 Python 3.9+。安装包直接来自 GitHub Releases。",
+  dlMacP: "One Project Home v0.1.5 Mac 版 · 622,369 字节 · ZIP",
+  dlMacBtn: "下载 Mac 版",
+  dlWinP: "One Project Home v0.1.5 Windows 版 · 620,230 字节 · ZIP",
+  dlWinBtn: "下载 Windows 版",
+  relH: "更新公告",
+  relSub: "每个版本都在这里，最新在前。完整公告与校验值见 GitHub Releases。",
+  foot1: "© 2026 杭州静霖易悦有限责任公司",
+  foot2: "One Project Home 免费开源，采用 Apache-2.0 许可证。"
+};
+var en = {};
+document.querySelectorAll("[data-i18n]").forEach(function(el){ en[el.dataset.i18n] = el.innerHTML; });
+var currentLang = "en";
+var titles = { en: "One Project Home — Jinglin Yiyue", zh: "One Project Home — 杭州静霖易悦有限责任公司" };
+var descs = {
+  en: document.querySelector('meta[name="description"]').getAttribute("content"),
+  zh: "One Project Home 是一款免费、开源的本地文件管家：每个项目一个工作区，供所有 AI 工具共用，文件杂活由确定性的本地代码完成，不烧模型词元。由杭州静霖易悦有限责任公司开发。"
+};
+function applyLang(lang){
+  currentLang = lang;
+  document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+  document.title = titles[lang];
+  document.querySelector('meta[name="description"]').setAttribute("content", descs[lang]);
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var v = (lang === "zh" ? zh : en)[el.dataset.i18n];
+    if (v !== undefined) el.innerHTML = v;
+  });
+  document.querySelectorAll("[data-langblock]").forEach(function(el){
+    el.style.display = el.dataset.langblock === lang ? "" : "none";
+  });
+  document.getElementById("langBtn").textContent = lang === "zh" ? "EN" : "中文";
+  document.getElementById("docLink").href = "https://github.com/pengyicai203-gif/one-project-home/blob/main/" + (lang === "zh" ? "README.md" : "README.en.md");
+  try { localStorage.setItem("oph-lang", lang); } catch(e) {}
+  render(document.querySelector('.tool[aria-pressed="true"]').dataset.tool);
+}
+document.getElementById("langBtn").addEventListener("click", function(){
+  applyLang(currentLang === "zh" ? "en" : "zh");
+});
+
 // Interactive demo: switching tools shows the same index answering each one.
 var logs = {
-  "Claude Code": [
-    ["ok","✓"," index query → projects/my-project/"],
-    ["ok","✓"," 3 files filed since last session"],
-    ["zero","0"," model calls spent on filing"]
-  ],
-  "Codex": [
-    ["ok","✓"," index query → projects/my-project/"],
-    ["ok","✓"," same workspace, same paths"],
-    ["zero","0"," model calls spent on filing"]
-  ],
-  "Cursor": [
-    ["ok","✓"," index query → projects/my-project/"],
-    ["ok","✓"," deliverables/ up to date"],
-    ["zero","0"," model calls spent on filing"]
-  ]
+  en: {
+    "Claude Code": [
+      ["ok","✓"," index query → projects/my-project/"],
+      ["ok","✓"," 3 files filed since last session"],
+      ["zero","0"," model calls spent on filing"]
+    ],
+    "Codex": [
+      ["ok","✓"," index query → projects/my-project/"],
+      ["ok","✓"," same workspace, same paths"],
+      ["zero","0"," model calls spent on filing"]
+    ],
+    "Cursor": [
+      ["ok","✓"," index query → projects/my-project/"],
+      ["ok","✓"," deliverables/ up to date"],
+      ["zero","0"," model calls spent on filing"]
+    ]
+  },
+  zh: {
+    "Claude Code": [
+      ["ok","✓"," 索引查询 → projects/my-project/"],
+      ["ok","✓"," 上次会话以来已归档 3 个文件"],
+      ["zero","0"," 次模型调用用于整理文件"]
+    ],
+    "Codex": [
+      ["ok","✓"," 索引查询 → projects/my-project/"],
+      ["ok","✓"," 同一工作区，同一路径"],
+      ["zero","0"," 次模型调用用于整理文件"]
+    ],
+    "Cursor": [
+      ["ok","✓"," 索引查询 → projects/my-project/"],
+      ["ok","✓"," deliverables/ 已是最新"],
+      ["zero","0"," 次模型调用用于整理文件"]
+    ]
+  }
 };
 var list = document.getElementById("logLines");
 function render(tool){
-  list.innerHTML = logs[tool].map(function(r){
+  list.innerHTML = logs[currentLang][tool].map(function(r){
     return '<li><span class="'+r[0]+'">'+r[1]+"</span>"+r[2]+"</li>";
   }).join("");
 }
@@ -342,6 +611,9 @@ document.querySelectorAll(".tool").forEach(function(btn){
   });
 });
 render("Claude Code");
+var savedLang = null;
+try { savedLang = localStorage.getItem("oph-lang"); } catch(e) {}
+applyLang(savedLang || ((navigator.language || "").toLowerCase().indexOf("zh") === 0 ? "zh" : "en"));
 
 // One reveal pass as sections arrive.
 var io = new IntersectionObserver(function(entries){
